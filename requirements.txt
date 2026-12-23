@@ -1,0 +1,7 @@
+numpy>=1.24
+pillow>=10.1
+opencv-python-headless>=4.8
+pytesseract>=0.3.10   # Level 2 only; also needs the Tesseract program installed
+imageio>=2.31         # --animate only
+imageio-ffmpeg>=0.4.9 # --animate only
+pytest>=7             # tests only
