@@ -2,6 +2,8 @@
 
 **Rebuild shredded documents from a single photo of the pile, using classic computer vision and OCR. No deep learning, and under 1,000 lines of readable Python.**
 
+**Code by Susmita Sen and Ribhu Mukherjee** · [@ribhu_susmita](https://www.instagram.com/ribhu_susmita/)
+
 <p align="center">
   <img src="docs/rebuild.gif" width="360" alt="Strips flying from the scanned pile back into three pages">
 </p>
@@ -237,4 +239,4 @@ Only shred and rebuild **your own** documents. The lesson goes the other way too
 
 ## License
 
-MIT. Made by Ribhu & Susmita ([@ribhu_susmita](https://www.instagram.com/ribhu_susmita/)) as a hands-on companion to our reel on how AI finds patterns in what looks random.
+MIT. Code by Susmita Sen and Ribhu Mukherjee ([@ribhu_susmita](https://www.instagram.com/ribhu_susmita/)) as a hands-on companion to our reel on how AI finds patterns in what looks random.
